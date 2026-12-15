@@ -13,7 +13,6 @@ ENV/
 !.env.example
 .streamlit/secrets.toml
 .streamlit/secrets.*.toml
-!.streamlit/secrets.toml.example
 *.local.toml
 
 # Local databases and user-data backups
